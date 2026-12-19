@@ -392,7 +392,7 @@
 <div class="container">
   <button class="theme-toggle-btn" onclick="toggleTheme()" id="themeBtn" title="Cambiar modo oscuro/claro">🌙</button>
 
-  <h2>🏢 Mi Condominio AppDemo</h2>
+  <h2>🏢 Mi Condominio 'AppDemo'</h2>
 
   <!-- LOGIN -->
   <div id="loginBox">
@@ -1457,9 +1457,9 @@
     var cardW = (cardAreaW - cardGap) / 2;
     var cardInnerW = cardW - 44;
 
-    var titleCard1 = envolverTexto(probe, "FONDO DISPONIBLE DEL EDIFICIO", cardInnerW, 16, "bold");
-    var titleCard2 = envolverTexto(probe, "DEUDA TOTAL ACUMULADA DEL EDIFICIO", cardInnerW, 16, "bold");
-    var subCard2 = envolverTexto(probe, "Por Propietarios con cuotas de Mantenimiento pendientes de pago", cardInnerW, 14, "italic");
+    var titleCard1 = envolverTexto(probe, "FONDO DISPONIBLE DEL CONDOMINIO", cardInnerW, 16, "bold");
+    var titleCard2 = envolverTexto(probe, "DEUDA TOTAL ACUMULADA DEL CONDOMINIO", cardInnerW, 16, "bold");
+    var subCard2 = envolverTexto(probe, "Por Propietarios con Cuotas de Mantenimiento pendientes de Pago", cardInnerW, 14, "italic");
 
     var maxTitleLines = Math.max(titleCard1.length, titleCard2.length, 1);
     var cardTop = 152;
@@ -1613,7 +1613,7 @@
   function descargarGraficoPagos() {
     var canvas = document.getElementById("canvasResumenPagos");
     var a = document.createElement("a");
-    a.download = "resumenEstadoPagos_Sucre774.png";
+    a.download = "resumenEstadoPagos_CondominioAppDemo.png";
     a.href = canvas.toDataURL("image/png");
     a.click();
   }
